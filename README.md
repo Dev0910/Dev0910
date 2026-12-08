@@ -61,6 +61,22 @@ I care about responsive mechanics, balanced progression, clear architecture, and
   </tr>
 </table>
 
+## In Development
+
+<table>
+  <tr>
+    <td width="32%" align="center" valign="middle">
+      <a href="https://github.com/Dev0910/RocketRaja"><img src="https://raw.githubusercontent.com/Dev0910/RocketRaja/main/Assets/Branding/AppIcon.png" alt="Rocket Raja icon showing a lantern-lit Diwali fireworks stall" width="170"></a>
+    </td>
+    <td width="68%" valign="top">
+      <h3><a href="https://github.com/Dev0910/RocketRaja">Rocket Raja</a></h3>
+      <p>A portrait incremental game about growing a Diwali fireworks stall. Stock shelves, earn offline, and prestige for Fame and Talents on the way to the Grand Diwali Finale.</p>
+      <p>I built the game in Unity and C#, with a data-driven economy, local save recovery, and a .NET simulator to test progression and balance.</p>
+      <p><a href="https://github.com/Dev0910/RocketRaja#run-from-source">Run from source</a></p>
+    </td>
+  </tr>
+</table>
+
 ## Featured Projects
 
 <table>
